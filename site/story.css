@@ -1,0 +1,71 @@
+main p{max-width:490px}
+nav{flex-wrap:wrap}
+nav a:last-child,.story a,.actions a{color:#e3b476}
+.actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.actions .cta{color:white}
+.actions .cta:hover{color:white;background:#bb5036}
+.actions a:not(.cta),.story a:not(.cta){text-decoration:underline;text-underline-offset:5px;text-decoration-color:#88674e}
+.actions a:hover,.story a:hover{color:white}
+.praise{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 5%;border-block:1px solid #98846566;padding:32px 0;margin-bottom:54px}
+.review-title{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.review-title a,.praise figcaption{font:14px/1.5 Arial,sans-serif;color:#d7b889}
+.review-title a:hover{text-decoration:underline}
+.praise figure{margin:0;border-top:1px solid #98846544;padding-top:20px}
+.praise q{font:italic clamp(20px,1.9vw,24px)/1.4 Georgia,serif}
+.praise figcaption{margin-top:10px}
+@media(max-width:680px){.praise{grid-template-columns:1fr;gap:16px}}
+#order{font:15px Arial;color:#f4e9cf;background:#1c2422;border:1px solid #766958;padding:12px;border-radius:5px}
+#episodes,.story{scroll-margin-top:25px}
+.story{display:grid;grid-template-columns:2fr 3fr;gap:5vw;border-top:1px solid #98846566;padding:65px 0}
+.story p{margin:0 0 20px}
+#future p:first-child{font-size:28px;line-height:1.3;color:#f4e9cf}
+#future{background:linear-gradient(110deg,#56241c77,transparent);padding-inline:4vw}
+#player button:disabled{opacity:.4;cursor:default}
+@media(max-width:740px){
+header{display:block}nav{margin-top:20px;gap:14px;letter-spacing:1px}
+.filters{flex-wrap:wrap}.filters input{flex-basis:100%}
+.story{grid-template-columns:1fr;padding-block:36px}
+.actions{gap:17px;font-size:16px}
+#future{padding-inline:16px}
+}
+.reach{display:grid;grid-template-columns:1fr 1fr 1.35fr;background:linear-gradient(110deg,#4b221c,#321c19);margin:0;border-top:1px solid #916441;padding:30px 0}
+.reach div{display:flex;flex-direction:column-reverse;justify-content:end;align-items:center;text-align:center;padding:0 10px}
+.reach div+div{border-left:1px solid #e3b47650}
+.reach dt{font:15px/1.45 Arial,sans-serif;color:#f0d9bd}
+.reach dd{margin:0 0 8px;color:#ffdda2;font:clamp(38px,4vw,60px)/1 Georgia,serif;letter-spacing:-.035em}
+.reach span{font-size:.68em;vertical-align:10%}
+@media(max-width:740px){
+.reach{grid-template-columns:1fr 1.15fr 1.4fr;padding:20px 0}
+.reach div{padding:0 4px}
+.reach dd{font-size:clamp(22px,6.4vw,36px)}
+.reach dt{font-size:clamp(11px,2.7vw,14px);text-wrap:balance}
+}
+#promos{padding:48px 0;border-top:1px solid #98846566;scroll-margin-top:12px}
+.promo-head,.promo-head div,#promos figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.promo-head button{border:1px solid #826e52;border-radius:50%;width:40px;height:40px;padding:0;justify-content:center;font-size:21px}
+.promo-head button:disabled{opacity:.32;cursor:default}
+.filmstrip{display:flex;position:relative;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#ab8359 #242926;padding-bottom:16px}
+#promos figure{margin:0;flex:none;scroll-snap-align:start;--side:min(76vw,420px);width:var(--side)}
+#promos .vertical{width:calc(var(--side)*267/476)}
+#promos iframe{border:0;display:block;background:#1c2422;width:100%;height:var(--side)}
+#promos figcaption{padding:14px 0;font:13px Arial}
+#promos figcaption a:hover{color:#e3b476}
+@media(max-width:520px){.promo-head h2{font-size:32px}.promo-head button{width:34px;height:34px}#promos figcaption{flex-wrap:wrap}}
+header .wordmark{display:inline-flex;align-items:center;gap:10px;flex:none;font:22px/1 Georgia,serif;letter-spacing:-.035em}
+.wordmark b,.wordmark em{font:inherit}
+.wordmark b{white-space:nowrap}
+.wordmark img{display:block;flex:none}
+@media(max-width:930px){
+.wordmark em{display:block}
+header .wordmark{font-size:21px}
+.wordmark img{width:39px;height:44px}
+header nav{gap:15px;letter-spacing:1px}
+}
+@media(max-width:740px){
+header{display:flex;gap:22px;padding:18px 0}
+header nav{margin:0;justify-content:flex-start;gap:14px 18px}
+}
+@media(max-width:460px){
+header{flex-direction:column;align-items:flex-start;gap:18px}
+header nav{width:100%;gap:12px 15px}
+}

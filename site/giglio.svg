@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" fill="#e3b476">
+<title>Giglio di Firenze</title>
+<path d="M50 1C46 12 34 20 40 34Q48 49 47 66H53Q52 49 60 34C66 20 54 12 50 1ZM47 73Q47 88 41 95L50 111L59 95Q53 88 53 73Z"/>
+<g id="petal">
+<path d="M39 65C34 44 15 41 14 54Q14 62 23 59C19 75 0 65 2 50C5 29 32 28 40 50L44 65ZM37 73Q33 87 23 81C25 96 41 94 44 73Z"/>
+<path d="M45 64Q42 33 27 23" stroke="#e3b476" stroke-width="3" fill="none"/>
+<path d="M32 29C19 28 17 21 20 17Q25 15 29 20Q28 14 33 14Q38 18 32 29Z"/>
+</g>
+<use href="#petal" transform="translate(100 0) scale(-1 1)"/>
+<rect x="31" y="66" width="38" height="6" rx="2"/>
+</svg>
