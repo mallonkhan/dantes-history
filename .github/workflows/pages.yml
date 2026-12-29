@@ -50,3 +50,24 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
 
+  https:
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+    steps:
+      - name: Enforce HTTPS when both certificates are ready
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          site=$(gh api "$endpoint")
+          if [ "$(jq -r .cname <<< "$site")" != danteshistory.com ] || [ "$(jq -r .https_enforced <<< "$site")" = true ]; then
+            exit 0
+          fi
+          for host in danteshistory.com www.danteshistory.com; do
+            if ! curl --resolve "$host:443:185.199.108.153" --max-time 20 -fsSI "https://$host/" >/dev/null; then
+              echo "::notice::Certificate pending for $host. Will check again on next run."
+              exit 0
+            fi
+          done
+          gh api --method PUT "$endpoint" -F https_enforced=true
