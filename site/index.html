@@ -105,7 +105,7 @@ const search=document.querySelector('input'),toggle=document.querySelector('#fil
 document.querySelector('#latest').href='#'+archive.at(-1).n
 document.querySelector('#count').textContent=archive.length+' recordings'
 const escapeText=value=>{const el=document.createElement('span');el.textContent=value;return el.innerHTML}
-const catalog=archive.concat(episodes.filter(e=>!archive.some(a=>a.n===e.n)))
+const catalog=archive
 const order=document.querySelector('#order')
 order.onchange=render
 function render(){
@@ -133,7 +133,8 @@ placePlayer(recording);modal.showModal();modal.scrollTop=0
 }
 modal.onclose=()=>{placePlayer();article.replaceChildren();if(archive.some(x=>location.hash==="#"+x.n))history.replaceState(null,'',location.pathname)}
 
-</script><script src="player.js"></script></html>
+</script><script src="player.js"></script><script src="feed.js"></script></html>
+
 
 
 
